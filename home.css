@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+* {
+    margin: 0;
+}
+body {
+    background-image: linear-gradient(to right, #c1d5a4, #f4ecd8);
+    background-image: url(new.png);
+    background-size: 100%;
+    display: flex;
+    justify-content: center;
+
+
+}
+
+header {
+    height: 100%vh;
+}
+
+a {
+    color: #2c3e2f;
+    text-decoration: none;
+}
+
+.container {
+    display: block;
+    justify-content: space-between;
+    background-image: linear-gradient(to right, #c1d5a4, #f4ecd8);
+    width: 100%;
+    position: sticky;
+    height: 15px;
+    padding: 35px;
+
+}
+
+.logo {
+    font-size: 35px;
+    text-transform: uppercase;
+    padding-top: -6px;
+    position: relative;
+    top: -10px;
+}
+
+ul {
+    width: 60%;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: -9px;
+    float: right;
+    padding-top: 10px;
+}
+
+ul a {
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+}
+
+ul a:hover {
+    border-bottom: 2px solid #2c3e2f;
+}
+
+#login,
+#signup {
+    border: solid 2px #2c3e2f;
+    padding: 3px;
+    border-radius: 10px;
+}
+
+.con h1 {
+
+    margin-top: 55px;
+    color: #2c3e2f;
+    width: 400px;
+    font-size: 90px;
+    padding-left: 30px;
+    animation-name: hello;
+    animation-duration: 2s;
+    position: relative;
+    left: 30px;
+
+
+}
+
+@keyframes hello {
+    0% {
+        translate: -450px 0px;
+    }
+
+    100% {
+        translate: 0px 0px;
+    }
+}
+
+.con h2 {
+    margin-top: 30px;
+    color: #2c3e2f;
+    animation-name: toUp;
+    animation-duration: 2s;
+    position: relative;
+    left: 30px;
+    font-size: 40px;
+
+}
+
+@keyframes toUp {
+    0% {
+        translate: 0px 600px;
+    }
+
+    100% {
+        translate: 0px 0px;
+    }
+}
+
+.con pre {
+    font-size: 25px;
+    margin-left: -180px;
+    margin-top: 50px;
+    word-spacing: 3px;
+    color: #2c3e2f;
+    animation-name: pree;
+    animation-duration: 2.3s;
+    position: relative;
+    left: -150px;
+
+
+}
+
+@keyframes pree {
+    0% {
+        translate: 0px 600px;
+    }
+
+    100% {
+        translate: 0px 0px;
+    }
+}
+
+.butt {
+    height: 70px;
+    width: 280px;
+    border-radius: 25px;
+    font-size: 35px;
+    margin-left: 70px;
+    margin-top: 50px;
+    border: 5px solid #2c3e2f;
+    color: #2c3e2f;
+    animation-name: bu;
+    animation-duration: 2.6s;
+    position: relative;
+    left: 70px;
+
+}
+
+@keyframes bu {
+    0% {
+        translate: 0px 500px;
+    }
+
+    100% {
+        translate: 0px 0px;
+    }
+}
+
+.butt:hover {
+    background-image: linear-gradient(to right, red, white, green);
+    border-color: #2c3e2f;
+
+    cursor: pointer;
+    color: black;
+}
+
+.foot {
+    display: flex;
+    justify-content: center;
+    background-color: #2c3e2f;
+    align-content: center;
+    margin-top: 180px;
+    color: white;
+    position: relative;
+    top: 19px;
+
+}
+
+#switch {
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: -2px;
+    border: 2px solid #2c3e2f;
+    border-radius: 20px;
+
+}
+
+#switch:hover {
+    background-color: #2c3e2f;
+    color: white;
+}
+
+.darkmode {
+    background-image: url(pic2.jpg);
+
+    h1 {
+        color: white;
+    }
+
+    h2 {
+        color: white;
+    }
+
+    pre {
+        color: white;
+    }
+
+}
+
+#search {
+    border: 2px solid #2c3e2f;
+    border-radius: 5px;
+    background-color: transparent;
+    position: relative;
+    top: 2px;
+}
+
+i {
+    cursor: pointer;
+    position: relative;
+    top: 2px;
+}

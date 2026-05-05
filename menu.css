@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+body{
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    color: #265a2e;
+    margin: 0;
+    background-color: #f4ecd8;
+    
+    
+}
+nav{
+    display:block;
+    justify-content:space-between;
+    background-image:linear-gradient(to right,#c1d5a4,#f4ecd8);
+    width:95%;
+    position:sticky;
+    top: 0;
+    z-index: 1000;
+    height:15px;
+    padding:35px;
+    color: #265a2e;
+    
+}
+ul{
+    color: #265a2e;
+    width:60%;
+    list-style:none;
+    display:flex;
+    justify-content:space-evenly;
+    align-items: center;
+    float:right;
+    padding-top:0px;
+    padding-bottom: 0px;
+}
+a{
+    position: relative;
+    top: -10px;
+}
+ul a{
+    position: relative;
+    top: -16px;
+    border-bottom:2px solid transparent;
+    cursor:pointer;
+}
+ul a:hover{
+    border-bottom:2px solid #2c3e2f;
+}
+
+#login,#signup{
+    border:solid 2px #2c3e2f;
+    padding:3px;
+    border-radius:10px;
+}
+.logo{
+    position: relative;
+    padding-left:15px ;
+    padding-top: 2px;
+    font-size: 37px;
+    top:-15px;
+    right: 20px;
+    text-decoration: none;
+    color: #265a2e;
+}
+
+.mr{
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    margin-right: 15px;
+    border-radius: 10px;
+
+    
+
+}
+
+.menu{
+    border-style: solid;
+    border-color: #002f07;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    border-width: 2px;
+    border-radius: 10px;
+    padding: 20px;
+    width: 85% ;
+    align-items: center;
+    display: flex;
+    box-shadow: 5px 5px 20px black;
+    margin: 10px auto ;
+    box-sizing: border-box;
+    height: 150px;
+    animation-name: men;
+    animation-duration: 2s;
+
+
+}
+@keyframes men{
+    0%{
+        translate: 0px 700px;
+    }
+    100%{
+        translate: 0px 0px;
+    }
+}
+
+.butt{
+    list-style: none;
+    font-size: 35px;
+    animation-name:pop;
+    animation-duration:2.6s;
+    border:2px solid #2c3e2f;
+    color:#4e7053;
+    border-radius: 10px;
+    background-color: transparent;
+    position: relative;
+    top: 10px;
+    cursor: pointer;
+    
+
+}
+.butt:hover{
+    background-image: linear-gradient(to right,red,white,green);
+    color: black;
+}
+@keyframes pop{
+    0%{
+        translate: 350px  0px;
+    }
+    100%{
+        translate: 0px 0px;
+    }
+}
+h4{
+    font-size: 25px;
+    font-style: italic;
+    color: #265a2e;
+    display: flex;
+    position: relative;
+    bottom: -4px;
+    
+}
+
+
+.itemdetails{
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    margin-left: 20px;
+    text-align: left;
+    position: relative;
+    top: 15px;
+}
+.pizzaname{
+
+    margin: 0;
+
+}
+.desc{
+    margin: 5px 0 0 0;
+
+
+}
+.menu h2{
+    margin: 0;
+    display: flex;
+}
+.menu p{
+
+    margin-bottom: 20px;
+    margin-right: 50px;
+}
+.titlemenu{
+   
+    font-size: 70px;
+    text-align: center;
+}
+footer  {
+
+    padding-top: 15px;
+    text-align: center;
+    height: 50px;
+    color: white;
+    font-style: italic;
+    align-items:center ;
+    background-color: #265a2e ;
+
+}
+.ordernow{
+    text-decoration: none;
+    border: #265a2e solid ;
+
+    font-size: 20px;
+    color: black;   
+    background-color: aliceblue;
+}
+#switch{
+    background-color:transparent;
+    font-size:15px;
+    margin-top:-30px;
+    border:2px solid #2c3e2f;
+    border-radius:20px;
+    cursor: pointer;
+}
+#switch:hover{
+    background-color:#517c58;
+    color:white;
+}
+.darkmode{
+    background-color: black;
+    color: white;
+    h4{
+    font-size: 25px;
+    font-style: italic;
+    color: #ffffff;
+    display: flex;
+    position: relative;
+    bottom: -4px;
+}
+.butt{
+    list-style: none;
+    font-size: 35px;
+    animation-name:pop;
+    animation-duration:2.6s;
+    border:2px solid #2c3e2f;
+    color:#ffffff;
+    border-radius: 10px;
+    background-color: transparent;
+    position: relative;
+    top: 10px;
+    cursor: pointer;
+    
+
+}
+}

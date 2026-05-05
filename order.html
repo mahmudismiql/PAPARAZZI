@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styleorder.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo" style="text-decoration: none; font-size: 27px;color: #265a2e;"><b>PAPARAZZI</b>🍕</a>
+        <ul>
+            <li>  <a href="index.html" style="text-decoration: none; color: #265a2e;  ">Home 🏠</a></li>
+            <li>  <a href="menu.html" style="text-decoration: none;color: #265a2e;   ">Menu 😋</a></li>
+            <li>  <a href="contactMe.html" style="text-decoration: none;color: #265a2e; " >Contact us 📞 </a></li>
+            <li>  <a href="policy.html" style="text-decoration: none;color: #265a2e; " >Policies 📜 </a></li>
+            <li>  <a href="findUs.html" style="text-decoration: none;color: #265a2e; "> Find us 🗺️</a></li>
+            <li>  <a href="signup.html" id="signup" style="text-decoration: none;color: #265a2e; ">Sign up</a></li>
+            <button id="switch" >Theme</button>
+            
+        </ul>
+    </nav>
+    <div class="temp">
+        <div class="grand">
+            <div class="name"><bold id="name">#</bold></div>
+            <form  method="get">
+                <div class="field">
+                    
+                    <input class="text" id="phone" type="tel" placeholder="Number" name="phone">
+                </div>
+                <div class="field">
+                    
+                    <input class="text" id="address" placeholder="Address" name="address">
+                </div>
+                <div class="field">
+                    
+                    <input class="text" id="notes" placeholder="Notes" name="notes">
+                </div>
+                <div class="submit" style="position: relative; top: 206px;">
+                    <input class="sub" id="sub" type="submit" value="order">
+                </div>
+            </form>
+            <div class="parent">
+                <div class="child-1">
+                    <button class="minus">
+                        <div class="minus">-</div>
+                    </button>
+                </div>
+                <div class="child-2">
+                    <button class="plus">
+                        <div class="plus">+</div>
+                    </button>
+                </div>
+                <div class="child-3">
+                    <span class="count">1</span>
+                </div>
+                <div class="child-4">
+                    <span class="price">50</span>EUR
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        All Rights Are Reserved For PAPARAZZI@gmail.com
+    </footer>
+    <script src="scriptorder.js"></script>
+</body>
+</html>

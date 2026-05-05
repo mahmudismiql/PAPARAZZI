@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paparazzi - Contact Us</title>
+    <link rel="stylesheet" href="contact.css">
+    <style>
+        #switch{
+    background-color:transparent;
+    cursor: pointer;
+    font-size:15px;
+    margin-top:-2px;
+    border:2px solid #2c3e2f;
+    border-radius:20px;
+    
+}
+#switch:hover{
+    background-color:#2c3e2f;
+    color:white;
+}
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="index.html">
+                <b>PAPARAZZI</b>🍕
+            </a></div>
+        <ul class="nav-links">
+            <li> <a href="index.html">Home 🏠</a></li>
+            <li> <a href="menu.html">Menu 😋</a></li>
+            <li> <a href="contactMe.html">Contact us 📞 </a></li>
+            <li> <a href="policy.html">Policies 📜 </a></li>
+            <li> <a href="findUs.html"> Find us 🗺️</a></li>
+            <li> <a href="signup.html" id="signup">Sign up</a></li>
+            <button id="switch">Theme</button>
+
+        </ul>
+
+    </nav>
+
+    <main class="contact-container">
+        <div class="contact-card">
+            <div class="contact-info">
+                <div class="info-overlay">
+                    <h2>Contact Us</h2>
+
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3>Send Message</h3>
+                <form id="contactForm">
+                    <div class="input-group">
+                        <input  placeholder="Your Name" id="name">
+                    </div>
+                    <div class="input-group">
+                        <input  placeholder="Your Email"  id="email">
+                    </div>
+                    <div class="input-group">
+                        <textarea placeholder="Your Message" rows="5" id="message"></textarea>
+                    </div>
+                    <button type="submit" class="send-btn">Send Message</button>
+            </div>
+        </div>
+    </main>
+    <footer class="main-footer">
+        <div class="container">
+            <p>&reg; All Rights Are Reserved For PAPARAZZI@gmail.com</p>
+        </div>
+    </footer>
+    <script src="contact.js"></script>
+    <!-- Validationnn -->
+    <script>
+        const form = document.getElementById('contactForm');
+        form.addEventListener('submit', (e) => {
+            const email = document.getElementById('email').value;
+            const name = document.getElementById('name').value;
+            const message = document.getElementById('message').value;
+
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!emailPattern.test(email)) {
+                alert("Please enter a valid email address");
+                e.preventDefault();
+            }
+
+            if (name.trim() === "") {
+                alert("name field cannot be empty");
+                e.preventDefault();
+            }
+            if (message.trim() === "") {
+                alert("ًcannot send empty message");
+                e.preventDefault();
+            }
+        });
+    </script>
+</body>
+
+</html>

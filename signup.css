@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+:root {
+    --bg-gradient-1: linear-gradient(to right,#c1d5a4,#f4ecd8);
+    --form-text: #333;
+    --input-border: #ddd;
+    --input-text: #000;
+    --button-hover: #5a6fd8;
+    --button-text: white;
+    --link-color: #667eea;
+}
+
+body.dark-theme {
+    background-image: linear-gradient(to right,black 45%,white);
+    --input-border: #444;
+    --input-text: #e0e0e0;
+    --button-bg: #764ba2;
+    --button-hover: #5f3d8a;
+    
+    --link-color: #a78bfa;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg-gradient-1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #265a2e;
+}
+
+.theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: auto;
+    max-width: 100px;
+    padding: 10px 15px;
+    background: var(--button-bg);
+    color: var(--button-text);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    background-color: #5a6fd8;
+}
+
+
+
+form {
+    background-color: white;
+    width: 400px;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 30px;
+    color: var(--form-text);
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+input::placeholder {
+    
+    opacity: 0.7;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: var(--button-bg);
+    color: var(--button-text);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    background-color: #5a6fd8;
+}
+
+
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+    display: block;
+}
+
+a:hover {
+    text-decoration: underline;
+}
